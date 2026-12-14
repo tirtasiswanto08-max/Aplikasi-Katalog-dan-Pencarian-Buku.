@@ -1,0 +1,11 @@
+1010;9786020633176;Bicara Itu Ada Seninya;Oh Su Hyang;Bhuana Ilmu Populer;2018;Pengembangan Diri;5
+1011;34567890;Petani Cabai;Tirta;Gramedia;2026;Novel;4
+1001;9786022916626;Laskar Pelangi;Andrea Hirata;Bentang Pustaka;2005;Novel;5
+1002;9786020332959;Laut Bercerita;Leila S. Chudori;Kepustakaan Populer Gramedia;2017;Novel;4
+1003;9786020324787;Negeri 5 Menara;Ahmad Fuadi;Gramedia Pustaka Utama;2009;Novel;6
+1004;9786020648298;Atomic Habits;James Clear;Gramedia Pustaka Utama;2019;Pengembangan Diri;2
+1005;9786024246941;Bumi;Tere Liye;Gramedia Pustaka Utama;2014;Fantasi;3
+1006;9786020333178;Pulang;Tere Liye;Republika;2015;Novel;4
+1007;9786024526980;Filosofi Teras;Henry Manampiring;Kompas;2018;Filsafat;7
+1008;9786022916633;Sang Pemimpi;Andrea Hirata;Bentang Pustaka;2006;Novel;3
+1009;9786020623398;Rich Dad Poor Dad;Robert T. Kiyosaki;Gramedia Pustaka Utama;2017;Keuangan;2
